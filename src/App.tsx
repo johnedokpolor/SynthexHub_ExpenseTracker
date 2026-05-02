@@ -65,7 +65,7 @@ const ExpenseTracker: React.FC = () => {
       },
     ]);
     descriptionInputRef.current?.focus(); // Managed focus
-  }, [expenses]);
+  }, [0]);
 
   // Performance optimization for total
   const total = useMemo(() => {
