@@ -1,0 +1,103 @@
+:root {
+  --indigo: #4f46e5;
+  --slate-800: #1e293b;
+  --slate-500: #64748b;
+  --rose: #e11d48;
+  --bg: #f8fafc;
+}
+
+.app-wrapper {
+  min-height: 100vh;
+  background-color: var(--bg);
+  padding: 4rem 1rem;
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    sans-serif;
+}
+
+.glass-card {
+  max-width: 420px;
+  margin: 0 auto;
+  background: #ffffff;
+  border-radius: 2rem;
+  padding: 2.5rem;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.035);
+  border: 1px solid rgba(241, 245, 249, 1);
+}
+
+.balance-display {
+  background: var(--indigo);
+  border-radius: 1.25rem;
+  padding: 2rem;
+  color: white;
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.amount-text {
+  font-size: 2.75rem;
+  font-weight: 800;
+  display: block;
+}
+
+.input-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.custom-label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: var(--slate-500);
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+
+.modern-input {
+  width: 90%;
+  padding: 0.875rem 1.25rem;
+  border-radius: 1rem;
+  border: 2px solid #f1f5f9;
+  background: #f8fafc;
+  font-size: 1rem;
+  transition: all 0.2s;
+}
+
+.modern-input:focus {
+  outline: none;
+  border-color: var(--indigo);
+  background: white;
+}
+
+.primary-button {
+  background: var(--slate-800);
+  color: white;
+  font-weight: 700;
+  padding: 1.1rem;
+  border-radius: 1rem;
+  border: none;
+  cursor: pointer;
+  margin-top: 0.5rem;
+}
+
+.expense-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.25rem 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.desc-main {
+  font-weight: 700;
+  color: var(--slate-800);
+}
+
+.cost-tag {
+  font-weight: 800;
+  color: var(--rose);
+}
